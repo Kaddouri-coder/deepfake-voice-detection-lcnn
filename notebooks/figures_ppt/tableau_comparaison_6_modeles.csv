@@ -1,0 +1,6 @@
+Configuration,Baseline Softmax (EER %),Proposé AM-Softmax (EER %)
+Seed 42,2.855 %,3.223 %
+Seed 123,3.277 %,3.249 %
+Seed 2026,3.894 %,2.491 %
+Moyenne ± Écart-type,3.342 % ± 0.522 %,2.988 % ± 0.431 %
+Meilleur Modèle,2.855 %,2.491 %

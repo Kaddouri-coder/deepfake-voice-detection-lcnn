@@ -1,0 +1,8 @@
+Métrique,Valeur (%)
+AUC-ROC,99.27 %
+Précision (Precision),99.71 %
+Rappel (Recall),97.51 %
+F1-Score,98.60 %
+EER,2.49 %
+FAR (Fausse Acceptation),2.49 %
+FRR (Faux Rejet),2.49 %
